@@ -1,101 +1,90 @@
-**Marketing Intelligence Report – 2026 Q4**  
-*(Based exclusively on the data supplied)*  
+**Marketing Intelligence Report**
+*Prepared for the Marketing Management Team*
 
 ---
 
-## 1. Executive Summary  
+## 1. Executive Summary
 
-- **Total spend across all channels:** **$4,135,624.32**  
-- **Total revenue generated:** **$42,859,357.81**  
-- **Overall ROAS (Revenue ÷ Spend):** **10.36 ×** (≈ 936 % ROI)  
+- **Total spend (all channels):** **$4,135,624.32**
+- **Total revenue (all channels):** **$42,859,357.81**
+- **Overall ROAS (revenue ÷ spend):** **≈ 10.4 ×** (i.e., $10.40 earned for every $1 spent).
 
-**Channel performance hierarchy (by ROAS / ROI):**  
+The portfolio is driven primarily by **LinkedIn** and **Google Ads**, which together generate **≈ 68 % of total revenue** while maintaining the highest return‑on‑ad‑spend (ROAS) and return‑on‑investment (ROI). **Meta** delivers the lowest ROAS (2.05 ×) and a negative budget‑efficiency score, indicating that current spend on Meta is not cost‑effective.
 
-| Rank | Channel   | ROAS | ROI % | Budget Efficiency |
-|------|-----------|------|------|-------------------|
-| 1    | LinkedIn  | 15.40 | 1,440 | **+11.16** |
-| 2    | Email     | 12.93 | 1,193 | **+5.50** |
-| 3    | Google Ads| 11.75 | 1,075 | **+3.90** |
-| 4    | Meta      | 2.05  | 105   | **‑20.56** |
+Recent weekly data (15 – 29 Nov 2026) show **stable or improving performance for LinkedIn and Google Ads**, but **sharp volatility for Email and Meta**, especially on the week of 29 Nov where Email ROAS fell to 2.33 × and CPA rose to $21.58.
 
-LinkedIn delivers the highest return on spend, while Meta shows a negative budget‑efficiency score, indicating that each dollar spent is eroding overall profitability.
-
-Weekly snapshots (Nov 15, 22, 29) reveal that **LinkedIn and Email** maintained or improved ROAS through the first two weeks, but both suffered a sharp decline on the week of **Nov 29** (especially Email, ROAS = 2.33). **Google Ads** also dropped dramatically on Nov 29 (ROAS = 6.82). Meta’s ROAS fell from an outlier high on Nov 15 (18.94) to a more modest 14.06 by Nov 29, still well above its overall average.
+A total of **47 anomalies** were detected, most of them concerning **Email** (spend, clicks, conversions, CPA, ROAS) and **Google Ads** (spend, clicks, conversions). These outliers point to irregular budgeting or execution issues that need immediate attention.
 
 ---
 
-## 2. What Worked  
+## 2. What Worked
 
-| Channel | Evidence of Strong Performance |
-|---------|---------------------------------|
-| **LinkedIn** | • Highest overall ROAS (15.40) and ROI (1,440 %). <br>• Positive budget‑efficiency (+11.16). <br>• Weekly ROAS rose from 10.92 → 14.27 → 16.06, showing an upward trend. <br>• CPA fell from $17.26 → $8.65 (week 22) before modestly rising to $12.16 (week 29). |
-| **Email** (first two weeks) | • Overall ROAS 12.93 and ROI 1,193 % – second‑best. <br>• Budget‑efficiency positive (+5.50). <br>• Week 22 CPA improved to $9.27 (down from $14.68 week 15). <br>• Conversions increased from 425 → 657 (week 22). |
-| **Meta** (early week) | • Week 15 ROAS 18.94 and ROI 1,794 % – the highest single‑week figure across all channels, indicating strong short‑term creative or targeting effectiveness. |
-| **Google Ads** (first two weeks) | • Week 15 ROAS 16.18 and ROI 1,518 % – strong early performance. <br>• CPA remained low (~$9.2‑$9.9). |
+| Channel | Key Metrics (full period) | Recent Weekly Trend (most recent week) | Why it matters |
+|---------|---------------------------|----------------------------------------|----------------|
+| **LinkedIn** | ROAS = 15.40 ×, ROI = 1,440 %, CPA = $12.68, Budget‑efficiency = +11.16 | ROAS = 16.06 ×, CPA = $12.16 (29 Nov) – **improving** | Highest ROAS and strong ROI; CPA remains low; weekly ROAS is rising, indicating efficient audience targeting and creative. |
+| **Google Ads** | ROAS = 11.75 ×, ROI = 1,075 %, CPA = $15.43, Budget‑efficiency = +3.90 | ROAS = 16.18 × (15 Nov) → 6.82 × (29 Nov) – **volatile** but still above overall average when high | When spend is at typical levels, ROAS exceeds 13 × and ROI > 1,500 %. The channel is a major revenue driver and can be scaled with tighter spend controls. |
+| **Email** (when performing) | ROAS = 12.93 ×, ROI = 1,193 %, CPA = $12.77, Budget‑efficiency = +5.50 | ROAS = 13.01 × (15 Nov) → 2.33 × (29 Nov) – **decline** | Historically strong ROAS and low CPA; the dip on 29 Nov is an outlier (see Anomaly Insights). |
+| **Meta** (specific weeks) | ROAS = 2.05 ×, ROI = 105 %, CPA = $31.66, Budget‑efficiency = ‑20.56 | ROAS = 18.94 × (15 Nov) → 14.47 × (22 Nov) → 14.06 × (29 Nov) – **brief spikes** | Although overall performance is poor, isolated weeks show high ROAS, suggesting that certain campaigns or audience segments can be profitable if isolated and replicated. |
 
-**Positive trends** are most evident for LinkedIn (steady ROAS growth) and Email (conversion lift and CPA reduction in week 22).  
-
----
-
-## 3. What Failed  
-
-| Channel | Evidence of Weakness / Decline |
-|---------|--------------------------------|
-| **Meta** (overall) | • Lowest overall ROAS (2.05) and ROI (105 %). <br>• Negative budget‑efficiency (‑20.56) – spend is not translating into proportional revenue. |
-| **Email** (week 29) | • ROAS collapsed to **2.33** (down 82 % from week 22). <br>• ROI fell to **132 %**. <br>• CPA spiked to **$21.58** (50 % higher than week 22). <br>• Spend dropped dramatically to **$388** (far below rolling mean). |
-| **Google Ads** (week 29) | • ROAS fell to **6.82** (down 58 % from week 22). <br>• ROI dropped to **582 %**. <br>• CPA jumped to **$19.97**. <br>• Spend fell to **$1,458** (well under rolling mean). |
-| **LinkedIn** (week 29) | • CPA rose to **$12.16** after a low of $8.65 in week 22, indicating a cost increase despite high ROAS. |
-| **All channels** | • No CTR data in the weekly trend set, limiting insight into audience engagement dynamics. |
-
-The sharp week‑29 downturn for Email and Google Ads suggests a systemic issue (e.g., budget cuts, targeting changes, or creative fatigue) that needs immediate investigation.
+**Take‑away:** LinkedIn is the most reliable high‑return channel. Google Ads delivers strong returns when spend is within its typical range. Email can still be a high‑performer but is currently unstable. Meta’s overall inefficiency outweighs its occasional spikes.
 
 ---
 
-## 4. Anomaly Insights  
+## 3. What Failed
 
-A total of **47 anomalies** were flagged. The most relevant to current performance are:
-
-| Channel | Date | Metric | Observed vs. Expected | Interpretation |
-|---------|------|--------|-----------------------|----------------|
-| **Email** | 2026‑10‑04 | Spend | $4,681 (below lower limit $5,025) | Under‑spending may have limited reach. |
-| **Email** | 2026‑10‑18 | Spend | $7,302 (above upper limit $7,159) | Over‑spending without proportional lift. |
-| **Email** | 2026‑11‑08 | CPA | $8.83 (below lower limit $11.17) | Very efficient acquisition that week. |
-| **Email** | 2026‑11‑29 | CPA | $21.58 (above upper limit $16.45) | Cost per acquisition more than 30 % higher than typical – aligns with the week‑29 performance drop. |
-| **Email** | 2026‑11‑29 | ROAS | 2.33 (below lower limit 11.72) | Extreme under‑performance; matches revenue slump. |
-| **Google Ads** | 2026‑11‑01 | Spend | $4,183 (below lower limit $4,833) | Early‑month spend reduction. |
-| **Google Ads** | 2026‑11‑29 | Spend | $1,458 (below lower limit $3,585) | Severe under‑spending coinciding with ROAS/CPA deterioration. |
-| **Google Ads** | 2026‑10‑11 | Clicks | 8,829 (above upper limit 7,768) | Higher click volume than expected, possibly driving the conversion spike (688 vs. mean 434). |
-| **Google Ads** | 2026‑11‑29 | Clicks | 1,373 (below lower limit 7,079) | Click volume collapsed, explaining lower conversions/ROAS. |
-
-**Key take‑away:** The week‑29 anomalies for Email and Google Ads (spend, CPA, ROAS, clicks) line up with the observed performance dip, indicating that the downturn is data‑driven rather than a reporting error.
+| Channel | Weak Metrics | Recent Weekly Issue | Potential Concern |
+|---------|--------------|---------------------|-------------------|
+| **Meta** (overall) | ROAS = 2.05 ×, ROI = 105 %, CPA = $31.66, Budget‑efficiency = ‑20.56 | Weekly ROAS fell back to ~14 × after a brief 18.9 × peak; CPA remains high | High cost per acquisition and negative budget efficiency indicate that the majority of spend is not translating into revenue. |
+| **Email** (latest week) | ROAS = 2.33 ×, CPA = $21.58, Conversions = 18 (vs. rolling mean ≈ 550) | Spend collapsed to $388 (vs. mean $6,144) → drastic drop in clicks (442 vs. mean ≈ 7,600) → ROAS and conversions plummet | The week of 29 Nov shows an **under‑spend** anomaly that caused a severe performance dip. The channel’s volatility suggests budgeting or execution gaps. |
+| **Google Ads** (week of 29 Nov) | ROAS = 6.82 ×, CPA = $19.97, Spend = $1,458 (vs. mean $5,580) | Spend fell far below expected range → clicks and conversions also fell → ROAS dropped | Under‑spending leads to under‑utilisation of a high‑return channel; the dip in performance is directly linked to the spend anomaly. |
+| **All Channels** | No single channel shows a consistent decline, but **budget‑efficiency** is negative for Meta and modest for Google Ads, indicating room for optimisation. | — | Inefficient allocation of budget can erode overall ROI even when individual ROAS looks healthy. |
 
 ---
 
-## 5. Strategic Recommendations  
+## 4. Anomaly Insights
 
-1. **Reallocate Budget Toward High‑ROAS Channels**  
-   - Increase LinkedIn spend by **10‑15 %** of the total budget, leveraging its +11.16 budget‑efficiency and consistent ROAS growth.  
-   - Reduce Meta spend by **20‑30 %** until its ROAS improves above the overall average (10.36).
+- **Email**
+  - **Spend anomalies** on 4 Oct (below), 18 Oct (above), 8 Nov (below), and 29 Nov (far below). The 29 Nov spend of $388 is **≈ 94 % lower** than the rolling mean, triggering a cascade of low clicks, conversions, ROAS, and a **high CPA** of $21.58.
+  - **Clicks**: 29 Nov recorded only 442 clicks versus a rolling mean of 7,631 – a **94 % drop**, confirming the under‑spend impact.
+  - **Conversions**: 18 Nov (657) was **above** expectation, while 29 Nov (18) was dramatically **below** (≈ 97 % lower).
+  - **CPA**: 29 Nov CPA of $21.58 exceeds the upper limit of $16.45, indicating cost inefficiency when spend is too low.
+  - **ROAS**: 29 Nov ROAS of 2.33 × is far below the lower limit of 11.72 ×, confirming a loss of revenue efficiency.
 
-2. **Investigate & Stabilize Week‑29 Decline for Email & Google Ads**  
-   - Conduct a rapid audit of campaign settings (budget caps, bid strategies, creative assets) for the week of **Nov 29**.  
-   - Verify that the low spend was intentional; if not, restore spend to at least the rolling mean (~$6k for Email, ~$5.6k for Google Ads).
+- **Google Ads**
+  - **Spend**: 29 Nov spend $1,458 is **≈ 74 % below** the rolling mean, causing clicks (1,373) and conversions (‑) to fall well under expected ranges.
+  - **Clicks**: 29 Nov clicks (1,373) are **≈ 84 % lower** than the rolling mean of 8,420, confirming under‑delivery.
+  - **Conversions**: 11 Oct showed 688 conversions, **≈ 58 % above** the mean, indicating that when spend is adequate, the channel can over‑perform.
 
-3. **Optimize CPA in Under‑Performing Weeks**  
-   - For Email, implement tighter audience segmentation or bid adjustments to bring CPA back toward the historic mean (~$12).  
-   - For Google Ads, test automated bidding (e.g., Target CPA) to prevent spikes like the $19.97 CPA observed on Nov 29.
+- **Meta** and **LinkedIn** have no recorded anomalies in the supplied list, suggesting that their weekly performance is within expected variance (except for Meta’s overall negative efficiency, which is a structural issue rather than a statistical outlier).
 
-4. **Leverage Meta’s Early‑Week Success**  
-   - Analyze the creative, audience, and placement that produced the **ROAS = 18.94** on Nov 15. Replicate successful elements in future Meta campaigns while monitoring cost efficiency.
-
-5. **Implement Continuous Anomaly Monitoring & Alerts**  
-   - Set automated thresholds (e.g., spend ± 20 % of rolling mean, CPA ± 30 % of mean) to trigger real‑time alerts.  
-   - Pair alerts with a rapid response SOP to adjust budgets or creative before performance deteriorates.
-
-*Prioritisation*: 1 → 2 → 3 → 4 → 5 (budget reallocation first, then root‑cause analysis, followed by CPA control, then Meta optimisation, and finally systematic monitoring).
+**Interpretation:** The most critical anomalies are the **under‑spend events** for Email and Google Ads on 29 Nov, which directly caused sharp drops in clicks, conversions, and ROAS, and inflated CPA. These are operational issues (budget pacing, pacing rules, or platform caps) rather than market‑driven performance changes.
 
 ---
 
-## 6. Overall Conclusion  
+## 5. Strategic Recommendations
 
-The portfolio delivers a strong **overall ROAS of 10.36 ×** (≈ 936 % ROI), driven primarily by LinkedIn, Email, and Google Ads. However, **Meta’s negative budget efficiency** and the **sharp week‑29 downturn** for Email and Google Ads expose vulnerability to budget and execution changes. By shifting spend toward the highest‑return channels, correcting the week‑29 anomalies, and instituting proactive monitoring, the organization can safeguard its current profitability and unlock further growth.
+1. **Re‑allocate budget from Meta to LinkedIn & Google Ads**
+   - Meta’s overall ROAS (2.05 ×) and negative budget‑efficiency (‑20.56) indicate poor spend utilisation. Shifting a portion of its budget to LinkedIn (ROAS = 15.4 ×) and Google Ads (ROAS = 11.75 ×) should lift overall ROI.
+
+2. **Implement spend‑pacing controls for Email and Google Ads**
+   - The 29 Nov under‑spend anomalies caused severe performance drops. Set minimum daily spend thresholds and automated alerts when spend deviates > 20 % from the rolling mean.
+
+3. **Conduct a deep‑dive on the high‑performing Meta weeks**
+   - Identify the specific campaigns, audience segments, or creative assets that generated ROAS > 14 × on 15 Nov and 22 Nov. Pilot those elements at scale while maintaining tighter budget controls.
+
+4. **Optimize Email creative and list hygiene**
+   - The volatility (ROAS ranging from 13.01 × to 2.33 ×) suggests inconsistent engagement. Test subject‑line variations, segmentation, and frequency caps to stabilise performance and bring CPA back toward the historical average (~$12.8).
+
+5. **Introduce a weekly performance dashboard with anomaly flags**
+   - Automate the detection of spend, click, conversion, CPA, and ROAS outliers (using the same rolling‑mean/standard‑deviation logic). Provide the marketing manager with real‑time alerts to correct pacing or creative issues before they impact revenue.
+
+*Prioritisation*:
+- **Immediate (0‑2 weeks):** Deploy spend‑pacing alerts for Email & Google Ads.
+- **Short‑term (2‑4 weeks):** Re‑allocate a portion of Meta budget and begin Meta pilot testing.
+- **Mid‑term (1‑2 months):** Launch Email creative tests and dashboard rollout.
+
+---
+
+## 6. Overall Conclusion
+
+The marketing mix is delivering a solid **overall ROAS of ~10.4 ×**, driven chiefly by LinkedIn and Google Ads. However, **Meta’s persistent inefficiency** and **operational under‑spend anomalies** in Email and Google Ads are eroding potential gains. By **re‑balancing budget toward high‑return channels**, **tightening spend controls**, and **leveraging the occasional high‑performing Meta tactics**, the organization can raise total ROI, stabilise CPA, and protect revenue growth against future volatility.
