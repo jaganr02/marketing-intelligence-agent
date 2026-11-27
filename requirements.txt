@@ -1,0 +1,13 @@
+
+pandas
+numpy
+scikit-learn
+groq
+langchain
+langchain-groq
+streamlit
+plotly
+reportlab
+python-dotenv
+joblib
+pytest

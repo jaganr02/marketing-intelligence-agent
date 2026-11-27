@@ -1,0 +1,11 @@
+competitor_id,competitor_name,ad_spend,share_of_voice,primary_channel
+COMP001,Competitor_1,68176.66,18.75,LinkedIn
+COMP002,Competitor_2,32662.61,29.71,Meta
+COMP003,Competitor_3,17330.25,18.05,LinkedIn
+COMP004,Competitor_4,36688.38,12.95,LinkedIn
+COMP005,Competitor_5,72247.91,28.85,Google Ads
+COMP006,Competitor_6,19289.5,22.55,Meta
+COMP007,Competitor_7,88941.48,20.85,Google Ads
+COMP008,Competitor_8,34042.97,32.32,Email
+COMP009,Competitor_9,88119.96,29.85,Email
+COMP010,Competitor_10,67879.39,14.47,Google Ads

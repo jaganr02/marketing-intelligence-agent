@@ -1,0 +1,101 @@
+segment_id,segment_name,age,gender,device,visits,purchases,avg_order_value
+SEG001,Professionals,59,Male,Tablet,15,6,1999.71
+SEG002,Entrepreneurs,19,Other,Desktop,3,6,3683.13
+SEG003,Professionals,53,Female,Tablet,34,5,2536.54
+SEG004,Entrepreneurs,39,Female,Tablet,30,4,2028.81
+SEG005,Business Owners,23,Other,Mobile,43,4,3906.31
+SEG006,Business Owners,22,Other,Tablet,3,9,3725.35
+SEG007,Freelancers,54,Male,Tablet,3,5,1137.55
+SEG008,Freelancers,25,Male,Mobile,11,5,4303.88
+SEG009,Freelancers,52,Other,Desktop,14,9,4657.81
+SEG010,Entrepreneurs,51,Male,Desktop,17,0,3980.27
+SEG011,Business Owners,18,Other,Desktop,13,1,1960.71
+SEG012,Students,21,Female,Mobile,19,1,694.93
+SEG013,Professionals,51,Female,Mobile,11,8,3052.1
+SEG014,Students,19,Female,Tablet,36,9,4084.42
+SEG015,Entrepreneurs,46,Female,Mobile,14,5,3774.77
+SEG016,Freelancers,47,Other,Tablet,7,8,1706.63
+SEG017,Freelancers,39,Female,Tablet,6,0,3155.24
+SEG018,Business Owners,27,Male,Desktop,21,8,1259.39
+SEG019,Students,35,Male,Desktop,27,9,2574.07
+SEG020,Entrepreneurs,59,Female,Desktop,25,6,278.66
+SEG021,Entrepreneurs,57,Female,Tablet,29,6,2245.71
+SEG022,Freelancers,19,Female,Tablet,33,4,295.62
+SEG023,Business Owners,35,Female,Desktop,24,7,622.46
+SEG024,Entrepreneurs,27,Other,Mobile,11,1,4853.36
+SEG025,Entrepreneurs,50,Other,Mobile,40,8,1497.51
+SEG026,Business Owners,35,Male,Desktop,19,9,3813.11
+SEG027,Students,29,Female,Mobile,8,1,4572.72
+SEG028,Freelancers,43,Female,Desktop,13,2,1782.05
+SEG029,Professionals,57,Other,Desktop,12,1,178.54
+SEG030,Entrepreneurs,35,Male,Mobile,22,1,151.7
+SEG031,Professionals,43,Other,Desktop,9,4,2732.97
+SEG032,Business Owners,27,Male,Mobile,46,1,4240.36
+SEG033,Entrepreneurs,49,Other,Tablet,15,3,3806.61
+SEG034,Students,21,Other,Desktop,37,6,1698.23
+SEG035,Freelancers,44,Other,Mobile,23,3,4209.18
+SEG036,Freelancers,59,Male,Desktop,37,0,524.86
+SEG037,Entrepreneurs,22,Female,Desktop,28,7,691.66
+SEG038,Professionals,51,Male,Tablet,42,9,1880.68
+SEG039,Professionals,55,Male,Mobile,7,7,3174.59
+SEG040,Freelancers,27,Other,Mobile,15,5,1620.5
+SEG041,Freelancers,36,Female,Tablet,10,5,4916.44
+SEG042,Professionals,33,Male,Tablet,12,1,4029.02
+SEG043,Business Owners,26,Male,Mobile,18,2,2758.61
+SEG044,Students,51,Male,Desktop,4,8,753.39
+SEG045,Professionals,32,Female,Mobile,34,9,1909.84
+SEG046,Professionals,34,Other,Tablet,24,2,2928.36
+SEG047,Professionals,55,Other,Desktop,4,0,1483.34
+SEG048,Entrepreneurs,24,Other,Desktop,49,7,742.19
+SEG049,Business Owners,51,Other,Mobile,26,8,4009.24
+SEG050,Business Owners,21,Female,Desktop,36,2,3516.11
+SEG051,Professionals,29,Other,Mobile,4,9,4149.68
+SEG052,Freelancers,37,Other,Tablet,28,4,2068.31
+SEG053,Students,54,Male,Tablet,30,1,960.79
+SEG054,Entrepreneurs,53,Other,Mobile,44,6,146.76
+SEG055,Freelancers,21,Other,Desktop,2,4,135.0
+SEG056,Professionals,58,Male,Tablet,5,9,2355.74
+SEG057,Business Owners,38,Male,Mobile,39,4,3852.76
+SEG058,Students,26,Male,Mobile,31,3,3068.89
+SEG059,Business Owners,36,Female,Mobile,13,7,4477.19
+SEG060,Freelancers,53,Female,Desktop,31,5,4553.44
+SEG061,Professionals,44,Male,Tablet,16,7,4661.89
+SEG062,Entrepreneurs,37,Female,Desktop,25,4,799.79
+SEG063,Professionals,23,Male,Mobile,19,0,4994.09
+SEG064,Business Owners,59,Male,Tablet,41,7,857.15
+SEG065,Freelancers,55,Male,Tablet,20,3,665.28
+SEG066,Professionals,38,Other,Tablet,6,2,1367.68
+SEG067,Students,40,Male,Mobile,2,2,4747.01
+SEG068,Professionals,59,Other,Mobile,17,1,2304.72
+SEG069,Entrepreneurs,36,Male,Mobile,39,1,1508.8
+SEG070,Business Owners,24,Male,Tablet,36,7,928.89
+SEG071,Students,22,Female,Mobile,9,3,2764.56
+SEG072,Freelancers,35,Female,Mobile,19,1,1917.77
+SEG073,Business Owners,52,Other,Mobile,1,8,3930.72
+SEG074,Entrepreneurs,52,Female,Tablet,19,3,1267.62
+SEG075,Students,18,Female,Tablet,32,6,2604.36
+SEG076,Professionals,49,Other,Desktop,39,0,2889.11
+SEG077,Entrepreneurs,25,Female,Tablet,34,6,2004.97
+SEG078,Entrepreneurs,55,Other,Tablet,9,8,1295.58
+SEG079,Business Owners,52,Female,Mobile,14,3,4203.5
+SEG080,Students,45,Female,Tablet,14,5,1407.18
+SEG081,Entrepreneurs,55,Other,Tablet,24,8,1832.02
+SEG082,Students,48,Female,Mobile,44,1,133.3
+SEG083,Entrepreneurs,29,Other,Desktop,2,9,2660.23
+SEG084,Entrepreneurs,34,Other,Desktop,41,2,3075.89
+SEG085,Professionals,23,Female,Desktop,45,9,1463.51
+SEG086,Professionals,32,Female,Desktop,37,1,1617.38
+SEG087,Business Owners,39,Female,Desktop,3,0,3139.15
+SEG088,Professionals,21,Female,Tablet,24,0,1428.6
+SEG089,Business Owners,22,Female,Mobile,27,2,782.67
+SEG090,Entrepreneurs,41,Other,Tablet,3,3,1284.13
+SEG091,Business Owners,48,Male,Mobile,4,5,3467.45
+SEG092,Students,52,Male,Mobile,2,8,3910.82
+SEG093,Professionals,45,Other,Tablet,26,5,1590.06
+SEG094,Business Owners,52,Female,Mobile,20,6,4938.11
+SEG095,Students,29,Male,Desktop,33,8,3783.81
+SEG096,Freelancers,52,Other,Mobile,26,6,953.37
+SEG097,Professionals,59,Female,Tablet,8,6,1552.58
+SEG098,Students,49,Male,Desktop,16,8,2814.5
+SEG099,Students,28,Female,Mobile,23,5,1578.82
+SEG100,Entrepreneurs,42,Other,Mobile,29,7,2929.03
